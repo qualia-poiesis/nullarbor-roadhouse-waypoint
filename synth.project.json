@@ -1,0 +1,11 @@
+{
+  "schema": "synth.project/v2",
+  "name": "nullarbor-roadhouse-waypoint",
+  "domain": "made_world",
+  "work_packet": "TW-13",
+  "entity_iri": "https://qualia.poiesis.org/entities/nullarbor-roadhouse-waypoint",
+  "entry_source": "source/nullarbor-roadhouse-waypoint.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}
